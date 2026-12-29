@@ -8,7 +8,7 @@ Upload a photo of a single item to compare six possible labels. The app displays
 
 <img src="docs/images/demo.png" width="660" alt="Streamlit upload screen listing the six supported materials and a file picker">
 
-*Local Streamlit interface preview with model loading skipped. No prediction is shown.*
+*Local Streamlit app with the ResNet-34 checkpoint loaded, ready for an image.*
 
 ## Run the app locally
 
